@@ -63,7 +63,7 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         print("\n[-] Testing interrupted by user.")
 
-#The New Code Reciver Code#✅
+#The New Code Reciver Code #✅
 
 import asyncio
 import os

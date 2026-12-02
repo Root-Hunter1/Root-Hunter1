@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="2046199c-b6ad-4dd3-83be-a11ee4a96a48.png" width="100%" alt="Root-Hunter1 banner">
+  <img src="5bfc12eeeca46a25005addd625fc02adda37094e" width="100%" alt="Root-Core banner">
 </p>
 
 <h1 align="center">Root-Core</h1>

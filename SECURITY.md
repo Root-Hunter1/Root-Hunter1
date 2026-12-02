@@ -16,7 +16,8 @@ This project follows the supported-versions policy above. Only the versions mark
 Please report security issues privately so we can investigate and, if needed, fix them before public disclosure.
 
 Preferred reporting options:
-- Create a private GitHub Security Advisory (recommended) — https://github.com/root_core1/Root-Core/security/advisories (if available)
+- Create a private GitHub Security Advisory (recommended) — https://github.com/root-core1/Root-Core/security/policy
+- (if available)
 - Or email: rootcore.support@gmail.com
 - If you need to encrypt your report, use our PGP key: <PGP_KEY_FINGERPRINT> (replace with actual fingerprint)
 

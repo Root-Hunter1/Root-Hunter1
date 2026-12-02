@@ -16,8 +16,8 @@ This project follows the supported-versions policy above. Only the versions mark
 Please report security issues privately so we can investigate and, if needed, fix them before public disclosure.
 
 Preferred reporting options:
-- Create a private GitHub Security Advisory (recommended) — https://github.com/Root-Hunter1/Root-Hunter1/security/advisories (if available)
-- Or email: roothunter.code@gmail.com 
+- Create a private GitHub Security Advisory (recommended) — https://github.com/root_core1/Root-Core/security/advisories (if available)
+- Or email: rootcore.support@gmail.com
 - If you need to encrypt your report, use our PGP key: <PGP_KEY_FINGERPRINT> (replace with actual fingerprint)
 
 When reporting, please include:
@@ -53,6 +53,6 @@ We appreciate responsible disclosure. Thank you for helping improve the security
 
 ## Contact / Maintainers
 
-- Repo: https://github.com/Root-Hunter1/Root-Hunter1
-- Maintainer: @Root-Hunter1
-- Email: roothunter.code@gmail.com
+- Repo: https://github.com/root-core1/Root-Core
+- Maintainer: @root-core1
+- Email: rootcore.support@gmail.com

@@ -83,9 +83,9 @@ Usage terms are available in [LICENSE](LICENSE).
 
 ## Maintainer
 
-- GitHub: [root-core1](https://github.com/root-core1/Root-Core)
-- GitHub: https://github.com/Root-Hunter1/game-full-script-website-
-- GitHub: https://github.com/Root-Hunter1/iot-sensor-dashboard
+- GitHub: [@root-core1](https://github.com/root-core1/Root-Core)
+- GitHub: https://github.com/root-core1/game-full-script-website-
+- GitHub: https://github.com/root-core1/iot-sensor-dashboard
 - Email: roothuntercode@gmai.com
 
 ---

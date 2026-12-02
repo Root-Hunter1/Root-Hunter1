@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="5bfc12eeeca46a25005addd625fc02adda37094e" width="100%" alt="Root-Core banner">
+  <img src="Modern Algorithm Education Badges.png" width="100%" alt="Root-Core banner">
 </p>
 
 <h1 align="center">Root-Core</h1>

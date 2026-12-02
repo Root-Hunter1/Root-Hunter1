@@ -86,7 +86,7 @@ Usage terms are available in [LICENSE](LICENSE).
 - GitHub: [@root-core1](https://github.com/root-core1/Root-Core)
 - GitHub: https://github.com/root-core1/game-full-script-website-
 - GitHub: https://github.com/root-core1/iot-sensor-dashboard
-- Email: roothuntercode@gmai.com
+- Email: rootcore.support@gmail.com
 
 ---
 

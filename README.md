@@ -45,7 +45,7 @@ Root-Core/
 ## Getting Started
 
 ```bash
-git clone https://github.com/Root-Hunter1/Root-Hunter1.git
+git clone https://github.com/root-core1/Root-Core.git
 cd Root-Core
 
 python3 -m venv venv
@@ -83,7 +83,7 @@ Usage terms are available in [LICENSE](LICENSE).
 
 ## Maintainer
 
-- GitHub: [@root-core1](https://github.com/Root-Hunter1)
+- GitHub: [root-core1](https://github.com/root-core1/Root-Core)
 - GitHub: https://github.com/Root-Hunter1/game-full-script-website-
 - GitHub: https://github.com/Root-Hunter1/iot-sensor-dashboard
 - Email: roothuntercode@gmai.com

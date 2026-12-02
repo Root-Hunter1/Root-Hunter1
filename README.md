@@ -10,7 +10,7 @@
 
 ## Overview
 
-Root-Hunter1 is a learning-focused collection of Python projects, algorithms, data structures, networking examples, and system-level experiments.
+Root-Core is a learning-focused collection of Python projects, algorithms, data structures, networking examples, and system-level experiments.
 
 ## Included Topics
 
@@ -26,7 +26,7 @@ Root-Hunter1 is a learning-focused collection of Python projects, algorithms, da
 ## Project Structure
 
 ```text
-Root-Hunter1/
+Root-Core/
 ├── algorithms/
 ├── data_structures/
 ├── examples/
@@ -46,7 +46,7 @@ Root-Hunter1/
 
 ```bash
 git clone https://github.com/Root-Hunter1/Root-Hunter1.git
-cd Root-Hunter1
+cd Root-Core
 
 python3 -m venv venv
 source venv/bin/activate
@@ -83,7 +83,7 @@ Usage terms are available in [LICENSE](LICENSE).
 
 ## Maintainer
 
-- GitHub: [@Root-Hunter1](https://github.com/Root-Hunter1)
+- GitHub: [@root-core1](https://github.com/Root-Hunter1)
 - GitHub: https://github.com/Root-Hunter1/game-full-script-website-
 - GitHub: https://github.com/Root-Hunter1/iot-sensor-dashboard
 - Email: roothuntercode@gmai.com
